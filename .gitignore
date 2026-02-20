@@ -1,0 +1,52 @@
+# Terraform
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.backup
+*.tfplan
+terraform.tfvars
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+crash.log
+
+# Ansible
+*.retry
+inventory/*/hosts.ini
+vault_pass.txt
+.vault_pass
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Reports and outputs
+reports/
+logs/
+*.log
+
+# Secrets
+*.pem
+*.key
+*.p12
+secrets.yml
+*secret*
+*credential*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
